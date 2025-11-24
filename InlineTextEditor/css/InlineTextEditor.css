@@ -1,0 +1,113 @@
+.inline-text-editor {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+.inline-text-display {
+    padding: 8px 12px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #f8f9fa;
+    transition: all 0.2s ease;
+    min-height: 18px;
+    word-wrap: break-word;
+}
+
+.inline-text-display:hover {
+    background-color: #e9ecef;
+    border-color: #ced4da;
+}
+
+.inline-text-display.empty {
+    color: #6c757d;
+    font-style: italic;
+}
+
+.inline-text-input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 2px solid #0078d4;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: inherit;
+    outline: none;
+    resize: vertical;
+    min-height: 18px;
+}
+
+.inline-text-input:focus {
+    border-color: #106ebe;
+    box-shadow: 0 0 0 1px #106ebe;
+}
+
+.inline-text-controls {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+    justify-content: flex-start;
+}
+
+.inline-text-button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.inline-text-button.save {
+    background-color: #0078d4;
+    color: white;
+}
+
+.inline-text-button.save:hover {
+    background-color: #106ebe;
+}
+
+.inline-text-button.cancel {
+    background-color: #f3f2f1;
+    color: #323130;
+    border: 1px solid #d2d0ce;
+}
+
+.inline-text-button.cancel:hover {
+    background-color: #edebe9;
+}
+
+.inline-text-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.inline-text-loading {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #0078d4;
+    font-size: 12px;
+}
+
+.inline-text-spinner {
+    width: 14px;
+    height: 14px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #0078d4;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.inline-text-error {
+    color: #d13438;
+    font-size: 12px;
+    margin-top: 4px;
+}
